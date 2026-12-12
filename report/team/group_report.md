@@ -2,15 +2,27 @@
 
 ## 1. Thông tin nhóm
 
-- Tên nhóm: ...
-- Số thành viên: ...
+- Tên nhóm: Nhom79
+- Số thành viên: 3
 - Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
 
 Tóm tắt kết quả buổi hiệu chỉnh frame 0 và frame 12 (số điểm bất đồng ban đầu, các quy ước nhóm đã chốt trong `QUYET_DINH.md`).
 
-...
+Ba thành viên gán độc lập frame 0 và frame 12 rồi so. Bất đồng ban đầu:
+
+| | Frame 0 | Frame 12 |
+|---|---:|---:|
+| Số khối Huy / Quân / Tài | 14 / 10 / 17 | 14 / 11 / 17 |
+| Cả 3 cùng gán / tổng số vật | 10 / 21 | 4 / 21 |
+| Khác lớp | 3 | 2 |
+| Hướng lệch > 15° | 0 | 3 |
+| Lệch kích thước > 15% | 8 | 14 |
+
+Bất đồng chính: vật thấy trên point cloud nhưng không thấy trong ảnh camera (ví dụ nhóm 5 người đi bộ ở frame 12, Quân không gán vì không có trong ảnh camera), lớp xe lớn (Truck/Van, Van/Car, Car/Cyclist), hướng người đi bộ và kích thước người đi bộ. Các ca và cách chốt ghi trong `QUYET_DINH.md` (11 dòng).
+
+Quy ước đã chốt sau họp: ... (điền sau khi họp)
 
 ## 3. Số liệu bất đồng trước và sau xử lý
 
