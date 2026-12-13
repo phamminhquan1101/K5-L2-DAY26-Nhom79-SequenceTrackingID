@@ -10,4 +10,4 @@
 | 1 | Tài → Huy / Quân | 7 | 5 Pedestrian của Quân (x 22–34 m) | Huy không gán các vật này ở frame 7 (Quân gán thừa hoặc Huy thiếu) | Chờ chốt |
 | 1 | Quân → Tài (tự đối chiếu) | 15 | Pedestrian ở (24.5, 8.2), (24.4, 8.8), (30.8, −3.5), (31.2, −4.2), (31.2, −4.9) | Hướng lệch ~179° và kích thước lệch 39–85% so với Quân | Cần soi lại và chốt |
 | 1 | Quân → Tài (tự đối chiếu) | 15 | Car (27.3, 3.7) | Tài gán Car, Quân gán Van, kích thước lệch 31% | Cần chốt lớp |
-| 1 | Quân → Tài (tự đối chiếu) | 15–24 | 2 Pedestrian x ≈ 48–50 m, Van x 40.3–47.5 m (f17–24) | Xa hơn 40 m, vượt ngưỡng guideline | Tài tự xem lại, xóa nếu ngoài 40 m |
+| 1 | Quân → Tài (tự đối chiếu) | 15–24 | 2 Pedestrian x ≈ 48–50 m, Van x 40.3–47.5 m (f17–24) | Xa hơn 40 m, vượt ngưỡng guideline | Đã xóa khỏi `nop_bai/p1/3.json` |

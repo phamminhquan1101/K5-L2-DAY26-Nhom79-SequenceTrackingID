@@ -14,7 +14,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 | --: | ----------------- | ----------- | ------------------------------ | ------------- | ------------------------------------------------ |
 |   1 | Dương Mạnh Huy | 2A202603301 | manhhuy2104@gmail.com          | 0–7          | Giữ guideline kiêm viết báo cáo nhóm       |
 |   2 | Phạm Minh Quân  | 2A202603307 | phamminhquan11012003@gmail.com | 7–15         | Trưởng nhóm kiêm kiểm hướng/kích thước |
-|   3 | Nguyễn Chí Tài | 2A202603223 | 26ai.tainc@vinuni.edu.v        | 15–24        | Giữ sổ ID kiêm QC                             |
+|   3 | Nguyễn Chí Tài | 2A202603223 | 26ai.tainc@vinuni.edu.vn        | 15–24        | Giữ sổ ID kiêm QC                             |
 
 ## Cá nhân
 
