@@ -8,6 +8,12 @@
 | 1 | Tài → Huy / Quân | 7 | Truck(Huy)/Van(Quân) x ≈ 31 m; Van(Huy)/Car(Quân) x ≈ 35 m | Hai người gán khác lớp cho cùng một vật ở frame gối | **Đã xử lý** — f7 của `1.json` thay toàn bộ bằng bản Quân; lớp khớp, `khac_biet_p1.csv` = 0 dòng |
 | 1 | Tài → Huy / Quân | 7 | Pedestrian ≈ (14.2, −6.0), Cyclist ≈ (22.4, 3.9) | Kích thước lệch 28% và 40% (>15%) | **Đã xử lý** — f7 của `1.json` thay toàn bộ bằng bản Quân |
 | 1 | Tài → Huy / Quân | 7 | 5 Pedestrian của Quân (x 22–34 m) | Huy không gán các vật này ở frame 7 (Quân gán thừa hoặc Huy thiếu) | **Đã xử lý** — f7 của `1.json` thay toàn bộ bằng bản Quân (giữ bản Quân làm chuẩn) |
-| 1 | Quân → Tài (tự đối chiếu) | 15 | Pedestrian ở (24.5, 8.2), (24.4, 8.8), (30.8, −3.5), (31.2, −4.2), (31.2, −4.9) | Hướng lệch ~179° và kích thước lệch 39–85% so với Quân | **Đã xử lý** — f15 của `3.json` thay toàn bộ bằng bản Quân |
-| 1 | Quân → Tài (tự đối chiếu) | 15 | Car (27.3, 3.7) | Tài gán Car, Quân gán Van, kích thước lệch 31% | **Đã xử lý** — f15 của `3.json` thay toàn bộ bằng bản Quân (Van theo bản Quân) |
-| 1 | Quân → Tài (tự đối chiếu) | 15–24 | 2 Pedestrian x ≈ 48–50 m, Van x 40.3–47.5 m (f17–24) | Xa hơn 40 m, vượt ngưỡng guideline | Đã xóa khỏi `nop_bai/p1/3.json` |
+| 1 | Quân → Tài | 15 | Pedestrian ở (24.5, 8.2), (24.4, 8.8), (30.8, −3.5), (31.2, −4.2), (31.2, −4.9) | Hướng lệch ~179° và kích thước lệch 39–85% so với Quân | **Đã xử lý** — f15 của `3.json` thay toàn bộ bằng bản Quân |
+| 1 | Quân → Tài | 15 | Car (27.3, 3.7) | Tài gán Car, Quân gán Van, kích thước lệch 31% | **Đã xử lý** — f15 của `3.json` thay toàn bộ bằng bản Quân (Van theo bản Quân) |
+| 1 | Quân → Tài | 15–24 | 2 Pedestrian x ≈ 48–50 m, Van x 40.3–47.5 m (f17–24) | Xa hơn 40 m, vượt ngưỡng guideline | Đã xóa khỏi `nop_bai/p1/3.json` |
+| 2 | Huy / Quân | 0–7 | Truck (26.0→30.4, 0.4) f0–6 và Van (31.0, 0.3) f7 — `gid 5` | Cùng một xe nhưng hai người gán khác lớp (Huy: Truck 6.46×2.78×2.84; Quân: Van 5.67×2.47×2.49), kích thước lệch 12–14% | **Chưa sửa** — cần chốt lớp chung, ghi vào `QUYET_DINH.md`, rồi gộp vào cùng Track `gid 5` |
+| 2 | Huy / Quân | 0–7 | Van (41.5→36.1, 3.5) f0–6 và Car (34.5, 3.4) f7 — `gid 3` | Cùng một xe nhưng khác lớp (Huy: Van 5.52×2.50×2.63; Quân: Car 3.89×1.77×1.81), kích thước lệch rõ | **Chưa sửa** — cần chốt lớp chung và kích thước, gộp vào cùng Track `gid 3` |
+| 2 | Quân / Tài | 15–16 | Car (27.3, 3.7) f15 và Van (26.2, 3.9) f16 — `gid 3` | Có vẻ cùng một xe nhưng lớp đổi Car → Van giữa f15 và f16; kích thước f15 (4.55×1.77×2.09) khác f7 (3.89×1.77×1.81) | **Chưa sửa** — cần xác nhận bằng mắt, chốt lớp, gộp Track |
+| 2 | Quân | 13 | Van (35.5, 0.3) và Van (35.7, 0.3) | Hai khối Van chồng lên nhau ở cùng vị trí, nghi là khối thừa | **Chưa sửa** — Quân xóa một khối |
+| 2 | Huy | 0 | Car (29.5, 4.2); 4 Pedestrian (x −17…−6, y −4…−5) | Chưa có `gid` (không nằm ở f7/f15); 4 người đi bộ nằm sau xe ghi hình, cần soi ảnh camera | **Chưa sửa** — cấp `gid` từ 17 hoặc xóa nếu không thấy trong ảnh camera |
+| 2 | Tài | 16, 23 | Car (31.7, 6.7) f16; Car (23.4, 7.1) f23 | Chưa có `gid` | **Chưa sửa** — cấp `gid` từ 17 và ghi vào `SO_ID.csv` |
