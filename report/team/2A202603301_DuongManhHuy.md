@@ -30,5 +30,3 @@ Tôi chuẩn bị CVAT 2.81.0, gán cuboid Phase 1 và làm Track Phase 2 cho kh
 ## 5. Tự đánh giá và bài học rút ra
 
 Tôi đã giữ riêng bản gốc trước kiểm chéo, xuất dữ liệu đúng khúc được giao và rà màu Track trước khi bàn giao. Lượt kiểm đầu của tôi chưa phát hiện các khác biệt mà Tài tìm được tại frame 7; lần sau tôi sẽ so trực tiếp từng vật ở frame gối với người làm khúc kế tiếp, ghi rõ quyết định về lớp, kích thước và vật có hoặc không có trong cả hai bản. Hai xe qua nhiều khúc từng bị cấp ID khác nhau, cho thấy cần đối chiếu cả vật ở đầu khúc với sổ ID chung, không chỉ các vật có mặt đúng frame gối.
-
-**Cần Huy xác nhận trước khi nộp:** nội dung tự đánh giá và cách nhóm sửa Phase 2 ở trên. `KIEM_CHEO.md` hiện còn ghi “Chưa sửa” ở các dòng Phase 2 dù báo cáo nhóm ghi số bất đồng sau xử lý bằng 0; cần Tài cập nhật hoặc giải thích trạng thái biên bản.
