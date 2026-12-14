@@ -18,13 +18,11 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+### DuongManhHuy-2A202603301
 
-```text
-report/team/2A202603307_PhamMinhQuan.md
-```
-
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khúc phụ trách:** STT 1, khúc frame 0–7 (gối frame 7 với Quân), tệp `1.json`.
+- **Vai trò & phần việc cụ thể:** Giữ guideline và viết báo cáo nhóm. Gán cuboid Phase 1, dựng Track và rà `gid` Phase 2 cho khúc 0–7; tham gia hiệu chỉnh frame 0 và 12, kiểm chéo khúc 7–15 của Quân. Tổng hợp các quyết định trong `QUYET_DINH.md` và nội dung `report/team/group_report.md`.
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p1/1.json`, `nop_bai/p2/goc/1.json`, `nop_bai/p2/1.json`, `QUYET_DINH.md`, `KIEM_CHEO.md`, `report/team/2A202603301_DuongManhHuy.md`.
 
 ### PhamMinhQuan-2A202603307
 

@@ -16,7 +16,7 @@
 
 ## Kết quả hiệu chỉnh frame 0 và 12
 
-Huy xác nhận cả nhóm đã so kết quả gán ở frame 0 và 12, không có bất đồng cần chốt thêm.
+Huy ban đầu không ghi nhận bất đồng sau lượt so trực tiếp. Khi đối chiếu số liệu từ ba bản gán, nhóm phát hiện các khác biệt ở bảng dưới và ghi cách xử lý theo từng ca ở trên.
 
 So bằng số liệu từ 3 bài (ghép vật cùng frame, tâm lệch ≤ 2 m; ngưỡng kích thước 15%, hướng 15° như `tools/ghep.py`):
 
