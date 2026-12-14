@@ -18,7 +18,7 @@ Gán cuboid Phase 1 cho khúc frame 15–24 (gối frame 15 với Quân), ghi bi
 - **Hiệu chỉnh (frame 0 và 12):** Tự gán độc lập frame 0 và 12 để so với Huy, Quân; sau đó xóa khỏi bản nộp vì không thuộc khúc của mình.
 - **Phase 1 (cuboid):** Gán 10 frame (15–24), 16–19 khối mỗi frame, lưu ở `nop_bai/p1/3.json` và `nop_bai/p1/goc/3.json` (commit `feat(p1): add segment 3 cuboid annotations (frames 15-24)`).
 - **Kiểm chéo & sửa lỗi:** Đối chiếu bằng script khúc của Huy (frame 7) và frame gối 15 với Quân; ghi lỗi về lớp, kích thước, hướng, khoảng cách >40 m vào `KIEM_CHEO.md`.
-- **Phase 2 (tracking & `gid`):** @@P2@@
+- **Phase 2 (tracking & `gid`):** Gộp các khối khúc 15–24 thành Track và điền `gid` theo sổ chung. Bản `nop_bai/p2/3.json` có 16 Track và 1 Shape, đủ `gid`, phủ frame 15–24; bản `goc/` giữ nguyên, bản sau kiểm chéo ghi vào `3.json`. Cập nhật `SO_ID.csv` cho khớp 22 `gid` trong `nhom.json`.
 
 ## 4. Bằng chứng
 
