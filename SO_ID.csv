@@ -1,9 +1,9 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 1,Car,xe con gan nhat ben trai (x~15.7 y~6.2),0,24,1
 2,Car,xe con thu hai ben trai (x~24.3 y~6.2),0,24,1
-3,Car,xe di nguoc chieu (x 34.5 -> 27.3 y~3.5; doi lop Van/Car/Van can chot),0,24,1
+3,Van,xe van di nguoc chieu (x 41.5 -> 18 y~3.5),0,24,1
 4,Cyclist,nguoi di xe dap (x 22.5 -> 14 y~4),1,24,1
-5,Van,xe van lon (x 31 -> 37.5 y~0.3; f0-6 gan Truck can chot),0,16,1
+5,Truck,xe tai lon di cung chieu (x 26 -> 39.5 y~0.4),0,16,1
 6,Pedestrian,nhom gan: nguoi ngoai cung y~-8.2,0,24,1
 7,Pedestrian,nhom gan: nguoi thu 2 y~-7.5,0,24,1
 8,Pedestrian,nhom gan: nguoi thu 3 y~-6.9,0,24,1
@@ -16,8 +16,8 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Pedestrian,nhom xa: nguoi y~-5.2,7,24,1
 16,Pedestrian,nguoi moi xuat hien tu f12 (x~23 y~-8.8),12,24,2
 17,Pedestrian,nguoi di bo phia sau xe x~-6.5 y~-5.5 (f0-6),0,6,1
-18,Truck,xe tai trung tam x~26 y~0.4 (f0-6),0,6,1
-19,Pedestrian,nguoi di bo phia sau xe x~-6.4 y~-4.7 (f0-6),0,6,1
-20,Pedestrian,nguoi di bo xa phia sau x~-17.2 y~-4.2 (f0-6),0,6,1
-21,Pedestrian,nguoi di bo xa phia sau x~-17.0 y~-5.1 (f0-6),0,6,1
-22,Car,xe con x~29.5 y~4.2 chi co f0,0,0,1
+18,Pedestrian,nguoi di bo phia sau xe x~-6.4 y~-4.7 (f0-6),0,6,1
+19,Pedestrian,nguoi di bo xa phia sau x~-17.2 y~-4.2 (f0-6),0,6,1
+20,Pedestrian,nguoi di bo xa phia sau x~-17.0 y~-5.1 (f0-6),0,6,1
+21,Car,xe con x~29.5 y~4.2 chi co f0,0,0,1
+22,Car,xe con x~31.7 y~6.7 chi co f16,16,16,3
