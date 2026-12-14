@@ -31,3 +31,9 @@ Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 - **STT & khúc phụ trách:** STT 2, khúc frame 7–15 (gối frame 7 với Huy, frame 15 với Tài), tệp `2.json`.
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm kiêm kiểm hướng/kích thước. Quản lý repo nhóm và là người duy nhất push; giữ `TEAM.md`. Gán cuboid Phase 1 và dựng Track, điền `gid` Phase 2 trong khúc của mình. Kiểm chéo khúc của Tài (người 3). Ghép Phase 1 và Phase 2 bằng `tools/ghep.py`, xử lý `khac_biet_p1.csv` và `khac_biet_p2.csv`, rà lệch kích thước/hướng ở các frame gối. Nộp form Phase 1, ghi 7 ký tự đầu mã commit `Phase 1`.
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### NguyenChiTai-2A202603223
+
+- **STT & khúc phụ trách:** STT 3, khúc frame 15–24 (gối frame 15 với Quân), tệp `3.json`.
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`) kiêm QC (`KIEM_CHEO.md`). Hiệu chỉnh độc lập frame 0 và 12; gán cuboid Phase 1 và dựng Track, điền `gid` Phase 2 cho khúc 15–24. Kiểm chéo khúc của Huy (frame 0–7) và đối chiếu frame gối 15 với Quân, ghi nhận biên bản kiểm chéo và cập nhật trạng thái xử lý trong `KIEM_CHEO.md`. Hoàn thiện `SO_ID.csv` khớp đủ 22 `gid` với `nop_bai/p2/nhom.json`.
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p1/3.json`, `nop_bai/p2/goc/3.json`, `nop_bai/p2/3.json`, `SO_ID.csv`, `KIEM_CHEO.md`, `report/team/2A202603223_NguyenChiTai.md`.
